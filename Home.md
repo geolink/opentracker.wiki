@@ -4,7 +4,6 @@ I have started the wiki to help new comers and to create a log of workable and s
 
 The top level master version will tend to be in beta test mode and will be under testing and debugging
 
-
 ## Known Workable Versions
-
 [19 May 2015](https://github.com/geolink/opentracker/tree/b585893cc5a8dda65777302e457f000dc69e0032) This is the current version I have been using and I know it to be operational.
+
