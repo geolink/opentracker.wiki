@@ -4,5 +4,5 @@ I have started the wiki to help new comers and to create a log of workable and s
 
 The top level master version will tend to be in beta test mode and will be under testing and debugging
 
-## Stable Releases can be found [HERE](https://github.com/geolink/opentracker/releases)
-
+## Stable Releases
+* [Version 3.1.0 - August 2015](https://github.com/geolink/opentracker/tree/v3.1.0)
